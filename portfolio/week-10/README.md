@@ -1,19 +1,18 @@
 
-## NÄDAL 10 — 
+## NÄDAL 10 — Portfoolio esitlus
 
 ## Nädala eesmärgid
 
-
-
-
+Kogu DACA programmi jooksul tehtud andmeanalüüsi töö koondamine terviklikuks esitluseks. Peamine eesmärk on tuua välja olulisemad andmeleiud, visualiseeringud ja nende põhjal tehtud ärilised järeldused.
+Meeskond koostab UrbanStyle'i juhatusele esitluse, mis ühendab SQL-i, Power BI ja Pythoni abil tehtud analüüsid ning annab juhtkonnale konkreetsed andmepõhised soovitused.
 
 ## Meeskonnaliikmete rollid
 
 | Nimi | Roll (Nädal 10) | OS |
 |---|---|---|
-| Kerty Kaljumäe |  | Windows |
-| Katariina Raid |  | Windows |
-| Marianne Sisask |  | Mac |
+| Kerty Kaljumäe | ... | Windows |
+| Katariina Raid | ... | Windows |
+| Marianne Sisask | ... | Mac |
 
 ## Väljund
 

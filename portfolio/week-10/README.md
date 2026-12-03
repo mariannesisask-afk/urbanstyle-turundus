@@ -10,9 +10,9 @@ Meeskond koostab UrbanStyle'i juhatusele esitluse, mis ühendab SQL-i, Power BI 
 
 | Nimi | Roll (Nädal 10) | OS |
 |---|---|---|
-| Kerty Kaljumäe | ... | Windows |
-| Katariina Raid | ... | Windows |
-| Marianne Sisask | ... | Mac |
+| Kerty Kaljumäe | SQL ja andmetöö | Windows |
+| Katariina Raid | Visualiseerimine | Windows |
+| Marianne Sisask | Python ja automatiseerimine | Mac |
 
 ## Väljund
 

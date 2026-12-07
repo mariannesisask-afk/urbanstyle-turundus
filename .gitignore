@@ -8,7 +8,6 @@ __pycache__/
 # Virtuaalkeskkond
 venv/
 .venv/
+
+# VS Code'i seadistused
 /.vscode/
-/output/
-/pipeline_output_test.csv
-/customers.csv
